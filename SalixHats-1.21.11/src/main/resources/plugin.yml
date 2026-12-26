@@ -1,0 +1,16 @@
+name: SalixHats
+version: 1.0.0
+main: dev.salix.hats.SalixHatsPlugin
+api-version: "1.21"
+commands:
+  hats:
+    description: Открыть меню 3D-шапок или перезагрузить конфиг
+    usage: /hats [reload]
+    permission: salixhats.use
+permissions:
+  salixhats.use:
+    description: Доступ к меню шапок
+    default: true
+  salixhats.reload:
+    description: Перезагрузка конфига шапок
+    default: op

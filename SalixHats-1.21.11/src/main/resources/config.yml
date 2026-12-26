@@ -1,0 +1,26 @@
+menu-title: "<light_purple>3D Шапки"
+
+sakura-particles:
+  period-ticks: 6
+  count: 2
+
+hats:
+  warden_hat:
+    name: "<dark_aqua>Шапка Вардена"
+    material: PAPER
+    item-model: "salix:warden_hat"
+    lore:
+      - "<gray>Тёмные сенсоры и 3D-детали Вардена"
+  sakura_hat:
+    name: "<light_purple>Шапка с сакурой"
+    material: PAPER
+    item-model: "salix:sakura_hat"
+    lore:
+      - "<gray>Объёмная шапка в стиле цветущей сакуры"
+      - "<light_purple>С падающими лепестками вокруг игрока"
+  sakura_crown:
+    name: "<light_purple>Сакура-венок"
+    material: PAPER
+    item-model: "salix:sakura_crown"
+    lore:
+      - "<gray>Лёгкий венок из лепестков"
